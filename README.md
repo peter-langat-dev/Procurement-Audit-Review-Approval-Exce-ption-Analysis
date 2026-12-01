@@ -12,6 +12,13 @@ Review a procurement register and classify each purchase order (PO) using four a
 4. **Duplicate review:** find duplicate references.
 
 Each PO then gets an **overall audit classification**.
+Overall Audit Classification transactions must meet the following:				
+	_ Amount less than Kes. 500000			
+	_ Transaction have every proper documentation			
+	_ transactions pass approval criteria			
+	_ transactions are no duplicate of other			
+<img width="321" height="101" alt="image" src="https://github.com/user-attachments/assets/67182bb6-5793-4a32-a13f-e5438e38a55d" />
+
 
 ## Dataset
 
